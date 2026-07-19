@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" fill="none" data-id="theme-13-understand">
+
+<path d="M8 33 C 13 31 19 31 24 33.5 C 29 31 35 31 40 33 V40 C 35 38 29 38 24 40.5 C 19 38 13 38 8 40 Z" fill="#F8FBF6" stroke="#207248" stroke-width="1.8" stroke-linejoin="round"></path>
+<path d="M24 33.5 V40.5" stroke="#207248" stroke-width="1.8"></path>
+<circle cx="24" cy="15" r="7.5" fill="#E8B23E"></circle>
+<path d="M20.5 15 L23 17.5 L26 13.5" stroke="#1F5238" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"></path>
+<path d="M21 24 H27 V26 H21 Z" fill="#1F5238"></path>
+</svg>

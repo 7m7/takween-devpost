@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" fill="none" data-id="theme-04-anger">
+
+<circle cx="24" cy="24" r="16" fill="#E6F1EB"></circle>
+<circle cx="24" cy="24" r="16" fill="none" stroke="#207248" stroke-width="2.4"></circle>
+<path d="M24 13 C 28 18 29 21 29 25 a5 5 0 1 1 -10 0 c 0-3 2-5 3.2-7 c 1 2 2 2 2 4 c 1-2 1-4 -0.2-7 Z" fill="#E8B23E"></path>
+<path d="M24 24 c 2 2 2.6 3 2.6 4.6 a2.6 2.6 0 1 1 -5.2 0 c 0-1.6 1-2.6 2.6-4.6 Z" fill="#207248"></path>
+</svg>

@@ -1,0 +1,193 @@
+/* =========================================================
+   Takween — Design Tokens
+   Source of truth: brand/Takween_Brand_v2.md (v2.2, June 2026)
+   ========================================================= */
+
+/* ===== @font-face: هذا الملف مرجع تصميم فقط، لا تحميله من public/index.html إطلاقاً (لا وسم
+   <link> يشير إليه) =====
+   إغلاق الفجوة ح (تحقق 6 يوليو): حُذفت نسخة @font-face المكرَّرة من هنا لأنها بلا أي وظيفة تشغيلية
+   (هذا الملف غير مُحمَّل في المتصفح إطلاقاً). المصدر الوحيد الفعلي لخطوط Readex Pro وAmiri الآن هو
+   <style> الرئيسي داخل index.html نفسه (نفس تعريفات @font-face، مطابقة تماماً لهذا الملف سابقاً).
+   نسخة قالب تقرير الصف المطبوع (buildClassReportHtml) أُبقيت كما هي عمداً، فهي نافذة مستقلة تماماً
+   بلا وصول لـ<style> الرئيسي. بقية هذا الملف (الألوان والمسافات ومقياس الخط) تبقى مرجع تصميم صالحاً،
+   مطابقاً لـbrand/Takween_Brand_v2.md. */
+
+:root {
+  /* ----- COLOR — PRIMARY ----- */
+  --color-primary:        #207248;   /* أخضر تكوين */
+  --color-primary-dark:   #1F5238;   /* hover, footer */
+  --color-primary-light:  #E6F1EB;   /* card bg, success surfaces */
+
+  /* ----- COLOR — ACCENT (gold/sand) ----- */
+  --color-accent:         #E8B23E;   /* ذهبي رملي */
+  --color-accent-dark:    #B58721;   /* hover */
+
+  /* ----- COLOR — SURFACE / NEUTRALS ----- */
+  --color-bg:             #EFF3EC;   /* page bg — مريمي */
+  --color-surface:        #F8FBF6;   /* cards, modals */
+  --color-warm-white:     #FAF7F0;   /* alt section bg */
+  --color-text:           #26332D;   /* primary text — فحمي هادئ */
+  --color-text-muted:     #6B7670;   /* secondary text */
+  --color-border:         #E4E7E5;   /* dividers, hairlines */
+
+  /* ----- COLOR — SEMANTIC ----- */
+  --color-success:        #3BA55C;
+  --color-warning:        #E0A82E;
+  --color-error:          #D9534F;
+  --color-info:           #3F88C5;
+
+  /* ----- TYPOGRAPHY — FAMILIES ----- */
+  --font-arabic: 'Readex Pro', 'IBM Plex Sans Arabic', 'Cairo', system-ui, -apple-system, sans-serif;
+  --font-latin:  'Inter', system-ui, -apple-system, sans-serif;
+  --font-display: var(--font-arabic);
+  --font-body:    var(--font-arabic);
+  /* خط نسخي للنصوص الشرعية (آية/حديث) */
+  --font-naskh:   'Amiri', 'Readex Pro', serif;
+
+  /* ----- TYPE SCALE ----- */
+  --text-xs:   12px;
+  --text-sm:   14px;
+  --text-base: 16px;
+  --text-lg:   18px;
+  --text-xl:   22px;
+  --text-2xl:  28px;
+  --text-3xl:  36px;
+  --text-4xl:  48px;  /* hero — extension of v2 scale */
+  --text-5xl:  64px;  /* hero hero */
+
+  /* ----- LINE HEIGHTS ----- */
+  --leading-tight:   1.2;
+  --leading-snug:    1.4;
+  --leading-normal:  1.6;
+  --leading-relaxed: 1.8;
+
+  /* ----- TRACKING ----- */
+  --tracking-tight:  -0.01em;
+  --tracking-normal: 0em;
+
+  /* ----- WEIGHTS ----- */
+  --weight-regular: 400;
+  --weight-medium:  500;
+  --weight-semibold: 600;
+  --weight-bold:    700;
+  --weight-extrabold: 700; /* أقصى وزن في Readex Pro */
+
+  /* ----- SPACING ----- */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+  --space-7: 48px;
+  --space-8: 64px;
+  --space-9: 96px;
+
+  /* ----- LAYOUT ----- */
+  --max-width: 1100px;
+  --gutter: 24px;
+  --section-pad-y-desktop: 80px;
+  --section-pad-y-mobile:  48px;
+  --card-padding: 24px;
+
+  /* ----- BREAKPOINTS (reference) ----- */
+  --bp-sm: 480px;
+  --bp-md: 768px;
+  --bp-lg: 1024px;
+  --bp-xl: 1280px;
+
+  /* ----- RADIUS ----- */
+  --radius-sm:   6px;
+  --radius-md:   12px;
+  --radius-lg:   20px;
+  --radius-full: 9999px;
+
+  /* ----- SHADOWS ----- */
+  --shadow-sm: 0 1px 2px rgba(31, 42, 36, 0.06);
+  --shadow-md: 0 4px 12px rgba(31, 42, 36, 0.08);
+  --shadow-lg: 0 12px 24px rgba(31, 42, 36, 0.10);
+  --shadow-focus: 0 0 0 3px rgba(32, 114, 72, 0.22);
+
+  /* ----- MOTION ----- */
+  --motion-fast: 120ms;
+  --motion-base: 220ms;
+  --motion-slow: 400ms;
+  --ease-default: cubic-bezier(0.4, 0, 0.2, 1);
+  --ease-emphasized: cubic-bezier(0.2, 0.0, 0, 1.0);
+}
+
+/* =========================================================
+   Semantic typography classes — apply directly OR use as
+   reference for component styles.
+   ========================================================= */
+
+.tk-h1 {
+  font-family: var(--font-display);
+  font-weight: var(--weight-bold);
+  font-size: var(--text-3xl);
+  line-height: var(--leading-tight);
+  color: var(--color-text);
+  letter-spacing: var(--tracking-tight);
+}
+.tk-h2 {
+  font-family: var(--font-display);
+  font-weight: var(--weight-bold);
+  font-size: var(--text-2xl);
+  line-height: var(--leading-snug);
+  color: var(--color-text);
+}
+.tk-h3 {
+  font-family: var(--font-display);
+  font-weight: var(--weight-semibold);
+  font-size: var(--text-xl);
+  line-height: var(--leading-snug);
+  color: var(--color-text);
+}
+.tk-lead {
+  font-family: var(--font-body);
+  font-weight: var(--weight-medium);
+  font-size: var(--text-lg);
+  line-height: var(--leading-relaxed);
+  color: var(--color-text);
+}
+.tk-body {
+  font-family: var(--font-body);
+  font-weight: var(--weight-regular);
+  font-size: var(--text-base);
+  line-height: var(--leading-relaxed);
+  color: var(--color-text);
+}
+.tk-small {
+  font-family: var(--font-body);
+  font-weight: var(--weight-regular);
+  font-size: var(--text-sm);
+  line-height: var(--leading-normal);
+  color: var(--color-text-muted);
+}
+.tk-eyebrow {
+  font-family: var(--font-body);
+  font-weight: var(--weight-bold);
+  font-size: var(--text-xs);
+  letter-spacing: 0.08em;
+  text-transform: none; /* Arabic doesn't uppercase — keep natural */
+  color: var(--color-primary);
+}
+
+/* =========================================================
+   Base — apply RTL + body type to root
+   ========================================================= */
+
+html { direction: rtl; }
+html[lang="en"], html[dir="ltr"] { direction: ltr; }
+
+body {
+  margin: 0;
+  background: var(--color-bg);
+  color: var(--color-text);
+  font-family: var(--font-body);
+  font-size: var(--text-base);
+  line-height: var(--leading-relaxed);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}

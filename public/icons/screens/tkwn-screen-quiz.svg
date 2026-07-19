@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" fill="none" data-id="screen-quiz">
+
+<circle cx="22" cy="25" r="16" fill="#207248"></circle>
+<path d="M18 21 a4 4 0 1 1 5 4 c -1.2 0.9 -1.6 1.6 -1.6 3.1" stroke="#ffffff" stroke-width="2.6" fill="none" stroke-linecap="round"></path>
+<circle cx="21.4" cy="32.5" r="1.8" fill="#ffffff"></circle>
+<path d="M36 7.6 C 36 9.844 37.156 11 39.4 11 C 37.156 11 36 12.156 36 14.4 C 36 12.156 34.844 11 32.6 11 C 34.844 11 36 9.844 36 7.6 Z" fill="#E8B23E"></path>
+</svg>

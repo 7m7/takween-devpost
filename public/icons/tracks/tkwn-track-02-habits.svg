@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" fill="none" data-id="track-02-habits">
+
+<path d="M24 41 V21" stroke="#B58721" stroke-width="3.2" stroke-linecap="round"></path>
+<path d="M24 27 C 15 25 11 18.5 12 12.5 C 19 12.5 24 19 24 27 Z" fill="#B58721"></path>
+<path d="M24 22 C 32 20 36 14 35 8.5 C 28.5 8.5 24 15 24 22 Z" fill="#207248"></path>
+<path d="M14 41 H34" stroke="#1F5238" stroke-width="2.6" stroke-linecap="round"></path>
+<path d="M35 6.4 C 35 8.116 35.884 9 37.6 9 C 35.884 9 35 9.884 35 11.6 C 35 9.884 34.116 9 32.4 9 C 34.116 9 35 8.116 35 6.4 Z" fill="#E8B23E"></path>
+</svg>

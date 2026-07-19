@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" fill="none" data-id="ui-certificate">
+
+<rect x="9" y="8" width="30" height="22" rx="4" fill="#F8FBF6" stroke="#207248" stroke-width="2.4"></rect>
+<g stroke="#E6F1EB" stroke-width="2" stroke-linecap="round"><path d="M14 14 H34"></path><path d="M14 19 H30"></path></g>
+<circle cx="24" cy="31" r="6.5" fill="#E8B23E"></circle>
+<path d="M19.5 35.5 L17 43 L24 39.5 L31 43 L28.5 35.5" fill="#207248"></path>
+</svg>

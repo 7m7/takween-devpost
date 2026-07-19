@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" fill="none" data-id="theme-17-sleep">
+
+<rect x="7" y="29" width="34" height="11" rx="5.5" fill="#E6F1EB"></rect>
+<path d="M7 34.5 H41" stroke="#207248" stroke-width="1.6" opacity="0.5"></path>
+<path d="M31 13 a9.5 9.5 0 1 1 -9.5 -9.6 a7.2 7.2 0 0 0 9.5 9.6 Z" fill="#207248"></path>
+<path d="M33 6.2 C 33 8.048 33.952 9 35.8 9 C 33.952 9 33 9.952 33 11.8 C 33 9.952 32.048 9 30.2 9 C 32.048 9 33 8.048 33 6.2 Z" fill="#E8B23E"></path>
+</svg>

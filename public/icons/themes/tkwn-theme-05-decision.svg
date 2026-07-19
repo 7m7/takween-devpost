@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" fill="none" data-id="theme-05-decision">
+
+<path d="M24 40 V25" stroke="#207248" stroke-width="3.4" stroke-linecap="round"></path>
+<path d="M24 25 L14 13" stroke="#207248" stroke-width="3.4" stroke-linecap="round"></path>
+<path d="M24 25 L34 13" stroke="#1F5238" stroke-width="3.4" stroke-linecap="round"></path>
+<path d="M16 19 L14 13 L20 16" stroke="#207248" stroke-width="2.8" fill="none" stroke-linecap="round" stroke-linejoin="round"></path>
+<path d="M32 19 L34 13 L28 16" stroke="#1F5238" stroke-width="2.8" fill="none" stroke-linecap="round" stroke-linejoin="round"></path>
+<circle cx="24" cy="25" r="3" fill="#E8B23E"></circle>
+</svg>

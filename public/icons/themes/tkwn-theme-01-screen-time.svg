@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" fill="none" data-id="theme-01-screen-time">
+
+<rect x="10" y="4" width="28" height="40" rx="5.5" fill="#207248"></rect>
+<rect x="14" y="9" width="20" height="27" rx="2.5" fill="#F8FBF6"></rect>
+<circle cx="24" cy="22" r="7" fill="none" stroke="#1F5238" stroke-width="1.8"></circle>
+<path d="M24 22 V17.5 M24 22 L27.3 24" stroke="#E8B23E" stroke-width="1.8" stroke-linecap="round"></path>
+<circle cx="24" cy="38" r="2" fill="#F8FBF6"></circle>
+</svg>

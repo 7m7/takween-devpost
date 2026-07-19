@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" fill="none" data-id="ui-locked">
+
+<rect x="12" y="21" width="24" height="18" rx="4.5" fill="#207248"></rect>
+<path d="M17 21 V16 a7 7 0 0 1 14 0 V21" stroke="#1F5238" stroke-width="3" fill="none" stroke-linecap="round"></path>
+<circle cx="24" cy="28" r="2.6" fill="#F8FBF6"></circle><rect x="22.7" y="29.5" width="2.6" height="5.5" rx="1.3" fill="#F8FBF6"></rect>
+</svg>

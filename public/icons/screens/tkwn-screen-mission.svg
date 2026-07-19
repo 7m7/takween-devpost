@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" fill="none" data-id="screen-mission">
+
+<circle cx="22" cy="26" r="14" fill="none" stroke="#207248" stroke-width="3"></circle>
+<circle cx="22" cy="26" r="8" fill="none" stroke="#207248" stroke-width="3"></circle>
+<circle cx="22" cy="26" r="3.2" fill="#E8B23E"></circle>
+<path d="M40 8 L27 22" stroke="#1F5238" stroke-width="2.8" stroke-linecap="round"></path>
+<path d="M33.5 19 L27 22 L30 15.5" stroke="#1F5238" stroke-width="2.8" fill="none" stroke-linecap="round" stroke-linejoin="round"></path>
+</svg>

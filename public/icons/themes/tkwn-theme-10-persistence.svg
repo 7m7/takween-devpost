@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" fill="none" data-id="theme-10-persistence">
+
+<path d="M5 40 L18 21 L26 31 L34 15 L44 40 Z" fill="#207248"></path>
+<line x1="34" y1="15" x2="34" y2="8" stroke="#1F5238" stroke-width="2.4" stroke-linecap="round"></line>
+<path d="M34 8 L41 10.5 L34 13 Z" fill="#E8B23E"></path>
+<circle cx="34" cy="15" r="2.2" fill="#E8B23E"></circle>
+</svg>

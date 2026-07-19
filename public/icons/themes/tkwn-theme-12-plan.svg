@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" fill="none" data-id="theme-12-plan">
+
+<rect x="9" y="11" width="30" height="28" rx="4" fill="#F8FBF6" stroke="#207248" stroke-width="2.4"></rect>
+<path d="M11 11 H37 a2 2 0 0 1 2 2 V18 H9 V13 a2 2 0 0 1 2 -2 Z" fill="#207248"></path>
+<path d="M16 8 V14 M32 8 V14" stroke="#1F5238" stroke-width="2.4" stroke-linecap="round"></path>
+<path d="M14 26 l2.4 2.4 l4 -4.4" stroke="#207248" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"></path>
+<path d="M14 33 l2.4 2.4 l4 -4.4" stroke="#207248" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"></path>
+<path d="M26 29.5 l2.4 2.4 l5 -5.4" stroke="#E8B23E" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"></path>
+</svg>

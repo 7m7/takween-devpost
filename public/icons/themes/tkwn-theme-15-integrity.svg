@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" fill="none" data-id="theme-15-integrity">
+
+<rect x="9" y="7" width="24" height="33" rx="4" fill="#F8FBF6" stroke="#207248" stroke-width="2.4"></rect>
+<g stroke="#207248" stroke-width="2" stroke-linecap="round" opacity="0.6"><path d="M14 14 H28"></path><path d="M14 19 H24"></path><path d="M14 24 H22"></path></g>
+<path d="M31 21 L40 24 V30 C40 35 35.5 38.5 31 40 C26.5 38.5 22 35 22 30 V24 Z" fill="#207248"></path>
+<path d="M27 30 L30 33 L35 27" stroke="#F8FBF6" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"></path>
+<circle cx="31" cy="20" r="2" fill="#E8B23E"></circle>
+</svg>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" fill="none" data-id="theme-18-food">
+
+<circle cx="24" cy="24" r="16" fill="#E6F1EB"></circle>
+<path d="M24 24 L24 8 A16 16 0 0 1 37.9 32 Z" fill="#E8B23E"></path>
+<g stroke="#207248" stroke-width="2" stroke-linecap="round">
+  <path d="M24 24 V8"></path>
+  <path d="M24 24 L10.1 32"></path>
+  <path d="M24 24 L37.9 32"></path>
+</g>
+<circle cx="24" cy="24" r="16" fill="none" stroke="#207248" stroke-width="2.6"></circle>
+</svg>

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" fill="none" data-id="theme-24-home-duty">
+
+<path d="M24 7 L41 21 H36.5 V40 H11.5 V21 H7 Z" fill="#207248"></path>
+<rect x="19.5" y="24" width="9" height="9" rx="1.5" fill="#E6F1EB"></rect>
+<circle cx="32" cy="34" r="6.5" fill="#E8B23E"></circle>
+<path d="M28.8 34 l2.2 2.2 l3.8 -4.2" stroke="#F8FBF6" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"></path>
+</svg>
